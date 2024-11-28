@@ -6,7 +6,7 @@
 You are welcome !
 * Have a new idea
 * Make improvements on pcb
-* or in esphome firware
+* or in esphome firwware
 
 We needs : 
 - new 3d box (actually openscad)
